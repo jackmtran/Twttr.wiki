@@ -34,3 +34,22 @@
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
+## Likes
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| tweetId        | integer   | not null, foreign key | 
+| userId         | integer   | not null, foreign key |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              | 
+
+## Retweets
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| tweetId        | integer   | not null, foreign key | 
+| userId         | integer   | not null, foreign key |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              | 
+
+
