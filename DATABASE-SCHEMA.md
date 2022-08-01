@@ -1,8 +1,7 @@
 ##
 ![twitter1](https://user-images.githubusercontent.com/99513086/182242733-71fd5e12-0040-43c1-ba80-133bd8046a1f.png)
-png)
 ----------------------------------------------------------------------------------------------------------------
- Users
+## Users
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
