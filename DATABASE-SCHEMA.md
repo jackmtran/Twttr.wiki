@@ -1,5 +1,6 @@
 ##
-![twitter](https://user-images.githubusercontent.com/99513086/182242195-a24b9442-d29e-4d01-aaa2-3a637f636236.png)
+![twitter1](https://user-images.githubusercontent.com/99513086/182242733-71fd5e12-0040-43c1-ba80-133bd8046a1f.png)
+png)
 ----------------------------------------------------------------------------------------------------------------
  Users
 | column name    | data type | details               | 
@@ -37,22 +38,5 @@
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
-## Likes
-| column name    | data type | details               | 
-|----------------|-----------|-----------------------| 
-| id             | integer   | not null, primary key | 
-| tweetId        | integer   | not null, foreign key | 
-| userId         | integer   | not null, foreign key |
-| createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              | 
-
-## Retweets
-| column name    | data type | details               | 
-|----------------|-----------|-----------------------| 
-| id             | integer   | not null, primary key | 
-| tweetId        | integer   | not null, foreign key | 
-| userId         | integer   | not null, foreign key |
-| createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              | 
 
 
