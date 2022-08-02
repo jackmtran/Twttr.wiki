@@ -21,8 +21,8 @@
 | content        | varchar   | not null              | 
 | imageURL       | varchar   |                       |
 | userId         | integer   | not null, foreign key | 
-| likes          | integer   | not null, foreign key | 
-| retweets       | integer   | not null, foreign key | 
+| likes          | integer   |                       | 
+| retweets       | integer   |                       | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
